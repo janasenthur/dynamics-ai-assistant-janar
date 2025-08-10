@@ -38,4 +38,4 @@ Use your own local materials without committing them.
 - All data stays local. The public repo never includes your docs or DB.
 
 ## License
-- See LICENSE (add your own).
+- MIT — see LICENSE.
