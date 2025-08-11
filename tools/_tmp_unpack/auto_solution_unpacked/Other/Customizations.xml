@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" languagecode="1033" version="1.0.0.0" generatedBy="dynamics-ai-assistant">
+    <Entities>
+    <Entity>new_Patient</Entity>
+    <Entity>new_Contact (Guardian)</Entity>
+    <Entity>new_Provider</Entity>
+    <Entity>new_Referral</Entity>
+    <Entity>new_Hygiene Visit</Entity>
+    <Entity>new_Eligibility Review</Entity>
+    <Entity>new_Program Agreement</Entity>
+    <Entity>new_Ortho Plan</Entity>
+    <Entity>new_Appointment</Entity>
+    <Entity>new_Invoice</Entity>
+    <Entity>new_Payment Authorization</Entity>
+    <Entity>new_Document</Entity>
+    <Entity>new_Comment</Entity>
+    <Entity>new_Notification</Entity>
+  </Entities>
+    <Roles />
+    <Workflows />
+    <Dashboards />
+    <EntityMaps />
+    <AttributeMaps />
+    <Relationships />
+    <Options />
+    <Languages />
+</ImportExportXml>

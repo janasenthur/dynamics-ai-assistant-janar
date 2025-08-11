@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>new_Referral</Name>
+  <LocalizedNames>
+    <LocalizedName description="Referral" languagecode="1033" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="" languagecode="1033" />
+  </Descriptions>
+  <!-- Add keys, ownership, primary name/field, relationships, etc. as needed. -->
+</Entity>

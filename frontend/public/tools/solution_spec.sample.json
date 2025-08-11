@@ -1,0 +1,18 @@
+{
+  "unique_name": "contoso_poc",
+  "friendly_name": "Contoso POC",
+  "version": "1.0.0.0",
+  "publisher_prefix": "new",
+  "entities": [
+    {
+      "logical_name": "project",
+      "display_name": "Project",
+      "description": "A simple project entity",
+      "attributes": [
+        { "logical_name": "name", "display_name": "Name", "data_type": "String", "required": true },
+        { "logical_name": "budget", "display_name": "Budget", "data_type": "Decimal" },
+        { "logical_name": "startdate", "display_name": "Start Date", "data_type": "DateTime" }
+      ]
+    }
+  ]
+}

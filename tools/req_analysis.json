@@ -1,0 +1,18 @@
+{
+  "summary_html": "<pre> The given text seems to consist of two parts: a flowchart of the Children's Dental Program process and two document templates related to the program. I will describe each part below:\n\n1. Flowchart of the Children's Dental Program process:\n   - The Manager receives a referral from CIHA for an initial eligibility check for braces.\n   - If approved, the Manager notifies the family about their decision.\n   - The Manager assigns the patient to a hygienist who completes 2 dental cleanings on the patient.\n   - The hygienist sends the patient's name to the Manager for second-level approval for eligibility into the Braces Program.\n   - The Manager schedules the first referral appointment for the patient with an orthodontist.\n   - The Manager schedules a meeting with the patient and family to review rules of the Braces Program.\n   - If the patient/family disagrees with the program or does not attend the meeting, the process ends.\n   - If they meet with and approve the dental plan, the Manager receives a copy and approves payments for orthodontist services based on the dental plan.\n   - The Manager receives and pays monthly invoices for services to the patient.\n   - The Hygienist continues cleaning services until braces are removed.\n   - Once the braces are removed, the patient is referred to CIHA for cleaning and dental services.\n\n2. Parent Agreement Template:\n   This document outlines the agreements that the parent/guardian must sign for their child to participate in the Braces Program. It includes terms such as using a PHHS braces doctor, scheduling appointments, maintaining oral hygiene, paying for costs, and agreeing to liability waivers for missed appointments or failure to keep teeth clean and healthy.\n\n3. Specialist Referral Letter Template:\n   This document is a letter template that the Children's Dental Program might send to specialists to cover all treatment fees for eligible patients, providing instructions on how to submit bills to EBCI Children’s Dental Program.</pre>",
+  "spec": {
+    "unique_name": "auto_solution",
+    "friendly_name": "Auto Solution",
+    "version": "1.0.0.0",
+    "publisher_prefix": "new",
+    "entities": []
+  },
+  "files": [
+    "C:\\Users\\janar\\Downloads\\DentalSystem\\CD RFI Program needs 2025.docx",
+    "C:\\Users\\janar\\Downloads\\DentalSystem\\CDP_Dental_Config_Workbook.xlsx",
+    "C:\\Users\\janar\\Downloads\\DentalSystem\\Children's Dental PM 6.25.pdf",
+    "C:\\Users\\janar\\Downloads\\DentalSystem\\Parent Agreement Template.docx",
+    "C:\\Users\\janar\\Downloads\\DentalSystem\\Specialist Referral  Letter Template.docx"
+  ],
+  "chars": 16951
+}
